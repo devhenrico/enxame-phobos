@@ -1,0 +1,574 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0036CF7B-91C4-406E-8315-E82BA5436182}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EnxamePhobos.UI</RootNamespace>
+    <AssemblyName>EnxamePhobos.UI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="adm\ManageAdm.aspx" />
+    <Content Include="adm\ManageAdmFilme.aspx" />
+    <Content Include="adm\ManageAdmSerie.aspx" />
+    <Content Include="css\style.css" />
+    <Content Include="filter\AdmFilterFilmeAcao.aspx" />
+    <Content Include="filter\AdmFilterFilmeComedia.aspx" />
+    <Content Include="filter\AdmFilterFilmeFiccao.aspx" />
+    <Content Include="filter\AdmFilterFilmeRomance.aspx" />
+    <Content Include="filter\AdmFilterFilmeTerror.aspx" />
+    <Content Include="filter\AdmFilterSerieAcao.aspx" />
+    <Content Include="filter\AdmFilterSerieComedia.aspx" />
+    <Content Include="filter\AdmFilterSerieFiccao.aspx" />
+    <Content Include="filter\AdmFilterSerieRomance.aspx" />
+    <Content Include="filter\AdmFilterSerieTerror.aspx" />
+    <Content Include="filter\UserFilterFilmeAcao.aspx" />
+    <Content Include="filter\UserFilterFilmeComedia.aspx" />
+    <Content Include="filter\UserFilterFilmeFiccao.aspx" />
+    <Content Include="filter\UserFilterFilmeRomance.aspx" />
+    <Content Include="filter\UserFilterFilmeTerror.aspx" />
+    <Content Include="filter\UserFilterSerieAcao.aspx" />
+    <Content Include="filter\UserFilterSerieComedia.aspx" />
+    <Content Include="filter\UserFilterSerieFiccao.aspx" />
+    <Content Include="filter\UserFilterSerieRomance.aspx" />
+    <Content Include="filter\UserFilterSerieTerror.aspx" />
+    <Content Include="img\#0f0f0f.png" />
+    <Content Include="img\a-chegada.png" />
+    <Content Include="img\a-culpa-e-das-estrelas.png" />
+    <Content Include="img\a-espia-que-sabia-de-menos.png" />
+    <Content Include="img\a-freira.png" />
+    <Content Include="img\a-maldicao-da-casa-winchester.png" />
+    <Content Include="img\a-million-little-things.png" />
+    <Content Include="img\a-noite-do-jogo.png" />
+    <Content Include="img\ad-astra.png" />
+    <Content Include="img\alien.png" />
+    <Content Include="img\altered-carbon.png" />
+    <Content Include="img\american-horror-story.png" />
+    <Content Include="img\amor-e-gelato.png" />
+    <Content Include="img\aquaman.png" />
+    <Content Include="img\arrested-development.png" />
+    <Content Include="img\arrow.png" />
+    <Content Include="img\as-branquelas.png" />
+    <Content Include="img\aves-de-rapina.png" />
+    <Content Include="img\bates-motel.png" />
+    <Content Include="img\black-mirror.png" />
+    <Content Include="img\blade-runner-2049.png" />
+    <Content Include="img\bridgerton.png" />
+    <Content Include="img\brooklyn-nine-nine.png" />
+    <Content Include="img\castle-rock.png" />
+    <Content Include="img\channel-zero.png" />
+    <Content Include="img\comer-rezar-amar.png" />
+    <Content Include="img\community.png" />
+    <Content Include="img\como-eu-era-antes-de-voce.png" />
+    <Content Include="img\dare-me.png" />
+    <Content Include="img\dark.png" />
+    <Content Include="img\de-volta-para-o-futuro.png" />
+    <Content Include="img\diario-de-bridget-jones.png" />
+    <Content Include="img\diario-de-uma-paixao.png" />
+    <Content Include="img\doctor-who.png" />
+    <Content Include="img\duro-de-matar-um-bom-dia-para-morrer.png" />
+    <Content Include="img\encontros-e-desencontros.png" />
+    <Content Include="img\ex-machina.png" />
+    <Content Include="img\exterminador-do-futuro-destino-sombrio.png" />
+    <Content Include="img\eye.png" />
+    <Content Include="img\ferias-frustradas.png" />
+    <Content Include="img\friends.png" />
+    <Content Include="img\gente-grande-2.png" />
+    <Content Include="img\gladiador.png" />
+    <Content Include="img\gossip-girl.png" />
+    <Content Include="img\hereditary.png" />
+    <Content Include="img\hidden.png" />
+    <Content Include="img\interestelar.png" />
+    <Content Include="img\invocacao-do-mal-2.png" />
+    <Content Include="img\it-a-coisa.png" />
+    <Content Include="img\jack-ryan.png" />
+    <Content Include="img\jogador-numero-1.png" />
+    <Content Include="img\john-wick-um-novo-dia-para-matar.png" />
+    <Content Include="img\jumanji-bem-vindo-a-selva.png" />
+    <Content Include="img\la-casa-de-papel.png" />
+    <Content Include="img\la-la-land.png" />
+    <Content Include="img\lore.png" />
+    <Content Include="img\love-is-blind.png" />
+    <Content Include="img\lovecraft-country.png" />
+    <Content Include="img\lupin.png" />
+    <Content Include="img\mad-max-estrada-da-furia.png" />
+    <Content Include="img\marianne.png" />
+    <Content Include="img\matrix.png" />
+    <Content Include="img\midsommar.png" />
+    <Content Include="img\missao-impossivel-efeito-fallout.png" />
+    <Content Include="img\narcos-mexico.png" />
+    <Content Include="img\normal-people.png" />
+    <Content Include="img\o-homem-do-futuro.png" />
+    <Content Include="img\o-homem-invisivel.png" />
+    <Content Include="img\o-jogo-de-ender.png" />
+    <Content Include="img\o-melhor-de-mim.png" />
+    <Content Include="img\o-primeiro-amor.png" />
+    <Content Include="img\os-caca-fantasmas.png" />
+    <Content Include="img\outlander.png" />
+    <Content Include="img\parks-and-recreation.png" />
+    <Content Include="img\penny-dreadful.png" />
+    <Content Include="img\perdido-em-marte.png" />
+    <Content Include="img\prison-break.png" />
+    <Content Include="img\ps-eu-te-amo.png" />
+    <Content Include="img\raised-by-wolves.png" />
+    <Content Include="img\rambo-ate-o-fim.png" />
+    <Content Include="img\resident-evil.png" />
+    <Content Include="img\se-beber-nao-case.png" />
+    <Content Include="img\simplesmente-acontece.png" />
+    <Content Include="img\sonic-o-filme.png" />
+    <Content Include="img\star-trek-discovery.png" />
+    <Content Include="img\star-wars-episodio-ix.png" />
+    <Content Include="img\stranger-things.png" />
+    <Content Include="img\superbad.png" />
+    <Content Include="img\superstore.png" />
+    <Content Include="img\ted-lasso.png" />
+    <Content Include="img\terrifier-2.png" />
+    <Content Include="img\the-100.png" />
+    <Content Include="img\the-bachelor.png" />
+    <Content Include="img\the-big-bang-theory.png" />
+    <Content Include="img\the-blacklist.png" />
+    <Content Include="img\the-boys.png" />
+    <Content Include="img\the-expanse.png" />
+    <Content Include="img\the-good-place.png" />
+    <Content Include="img\the-haunting-of-hill-house.png" />
+    <Content Include="img\the-mandalorian.png" />
+    <Content Include="img\the-middle.png" />
+    <Content Include="img\the-new-girl.png" />
+    <Content Include="img\the-oc.png" />
+    <Content Include="img\the-office-us.png" />
+    <Content Include="img\the-orville.png" />
+    <Content Include="img\the-outsider.png" />
+    <Content Include="img\the-punisher.png" />
+    <Content Include="img\the-terror.png" />
+    <Content Include="img\the-umbrella-academy.png" />
+    <Content Include="img\the-walking-dead.png" />
+    <Content Include="img\the-witcher.png" />
+    <Content Include="img\this-is-us.png" />
+    <Content Include="img\titanic.png" />
+    <Content Include="img\todo-poderoso.png" />
+    <Content Include="img\um-lugar-silencioso.png" />
+    <Content Include="img\uma-noite-no-museu.png" />
+    <Content Include="img\perfil-user.png" />
+    <Content Include="img\velozes-e-furiosos-7.png" />
+    <Content Include="img\venom.png" />
+    <Content Include="img\vikings.png" />
+    <Content Include="img\vingadores-ultimato.png" />
+    <Content Include="img\virgin-river.png" />
+    <Content Include="img\westworld.png" />
+    <Content Include="img\you.png" />
+    <Content Include="index_user.html" />
+    <Content Include="index_adm.html" />
+    <Content Include="index.html" />
+    <Content Include="js\script.js" />
+    <Content Include="Login.aspx" />
+    <Content Include="newpassword\NewPassword.aspx" />
+    <Content Include="newuser\NewUser.aspx" />
+    <Content Include="plans_user.html" />
+    <Content Include="plans_adm.html" />
+    <Content Include="plans.html" />
+    <Content Include="resource\css\style.css" />
+    <Content Include="resource\img\#0f0f0f.png" />
+    <Content Include="resource\img\filme-acao.png" />
+    <Content Include="resource\img\filme-comedia.png" />
+    <Content Include="resource\img\filme-ficcao.png" />
+    <Content Include="resource\img\filme-romance.png" />
+    <Content Include="resource\img\filme-terror.png" />
+    <Content Include="resource\img\fundo-card.png" />
+    <Content Include="resource\img\logo-grande.png" />
+    <Content Include="resource\img\logo-pequeno.png" />
+    <Content Include="resource\img\fundo.png" />
+    <Content Include="resource\img\logo.png" />
+    <Content Include="resource\img\serie-acao.png" />
+    <Content Include="resource\img\serie-comedia.png" />
+    <Content Include="resource\img\serie-ficcao.png" />
+    <Content Include="resource\img\serie-romance.png" />
+    <Content Include="resource\img\serie-terror.png" />
+    <Content Include="resource\js\script.js" />
+    <Content Include="user\ProfileUser.aspx" />
+    <Content Include="user\UserFavorite.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="adm\DefaultAdm.Master.cs">
+      <DependentUpon>DefaultAdm.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adm\DefaultAdm.Master.designer.cs">
+      <DependentUpon>DefaultAdm.Master</DependentUpon>
+    </Compile>
+    <Compile Include="adm\ManageAdm.aspx.cs">
+      <DependentUpon>ManageAdm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adm\ManageAdm.aspx.designer.cs">
+      <DependentUpon>ManageAdm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adm\ManageAdmFilme.aspx.cs">
+      <DependentUpon>ManageAdmFilme.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adm\ManageAdmFilme.aspx.designer.cs">
+      <DependentUpon>ManageAdmFilme.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adm\ManageAdmSerie.aspx.cs">
+      <DependentUpon>ManageAdmSerie.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adm\ManageAdmSerie.aspx.designer.cs">
+      <DependentUpon>ManageAdmSerie.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilme.Master.cs">
+      <DependentUpon>AdmFilterFilme.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilme.Master.designer.cs">
+      <DependentUpon>AdmFilterFilme.Master</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeAcao.aspx.cs">
+      <DependentUpon>AdmFilterFilmeAcao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeAcao.aspx.designer.cs">
+      <DependentUpon>AdmFilterFilmeAcao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeComedia.aspx.cs">
+      <DependentUpon>AdmFilterFilmeComedia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeComedia.aspx.designer.cs">
+      <DependentUpon>AdmFilterFilmeComedia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeFiccao.aspx.cs">
+      <DependentUpon>AdmFilterFilmeFiccao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeFiccao.aspx.designer.cs">
+      <DependentUpon>AdmFilterFilmeFiccao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeRomance.aspx.cs">
+      <DependentUpon>AdmFilterFilmeRomance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeRomance.aspx.designer.cs">
+      <DependentUpon>AdmFilterFilmeRomance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeTerror.aspx.cs">
+      <DependentUpon>AdmFilterFilmeTerror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterFilmeTerror.aspx.designer.cs">
+      <DependentUpon>AdmFilterFilmeTerror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerie.Master.cs">
+      <DependentUpon>AdmFilterSerie.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerie.Master.designer.cs">
+      <DependentUpon>AdmFilterSerie.Master</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieAcao.aspx.cs">
+      <DependentUpon>AdmFilterSerieAcao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieAcao.aspx.designer.cs">
+      <DependentUpon>AdmFilterSerieAcao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieComedia.aspx.cs">
+      <DependentUpon>AdmFilterSerieComedia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieComedia.aspx.designer.cs">
+      <DependentUpon>AdmFilterSerieComedia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieFiccao.aspx.cs">
+      <DependentUpon>AdmFilterSerieFiccao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieFiccao.aspx.designer.cs">
+      <DependentUpon>AdmFilterSerieFiccao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieRomance.aspx.cs">
+      <DependentUpon>AdmFilterSerieRomance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieRomance.aspx.designer.cs">
+      <DependentUpon>AdmFilterSerieRomance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieTerror.aspx.cs">
+      <DependentUpon>AdmFilterSerieTerror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\AdmFilterSerieTerror.aspx.designer.cs">
+      <DependentUpon>AdmFilterSerieTerror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilme.Master.cs">
+      <DependentUpon>UserFilterFilme.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilme.Master.designer.cs">
+      <DependentUpon>UserFilterFilme.Master</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeAcao.aspx.cs">
+      <DependentUpon>UserFilterFilmeAcao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeAcao.aspx.designer.cs">
+      <DependentUpon>UserFilterFilmeAcao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeComedia.aspx.cs">
+      <DependentUpon>UserFilterFilmeComedia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeComedia.aspx.designer.cs">
+      <DependentUpon>UserFilterFilmeComedia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeFiccao.aspx.cs">
+      <DependentUpon>UserFilterFilmeFiccao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeFiccao.aspx.designer.cs">
+      <DependentUpon>UserFilterFilmeFiccao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeRomance.aspx.cs">
+      <DependentUpon>UserFilterFilmeRomance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeRomance.aspx.designer.cs">
+      <DependentUpon>UserFilterFilmeRomance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeTerror.aspx.cs">
+      <DependentUpon>UserFilterFilmeTerror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterFilmeTerror.aspx.designer.cs">
+      <DependentUpon>UserFilterFilmeTerror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerie.Master.cs">
+      <DependentUpon>UserFilterSerie.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerie.Master.designer.cs">
+      <DependentUpon>UserFilterSerie.Master</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieAcao.aspx.cs">
+      <DependentUpon>UserFilterSerieAcao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieAcao.aspx.designer.cs">
+      <DependentUpon>UserFilterSerieAcao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieComedia.aspx.cs">
+      <DependentUpon>UserFilterSerieComedia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieComedia.aspx.designer.cs">
+      <DependentUpon>UserFilterSerieComedia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieFiccao.aspx.cs">
+      <DependentUpon>UserFilterSerieFiccao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieFiccao.aspx.designer.cs">
+      <DependentUpon>UserFilterSerieFiccao.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieRomance.aspx.cs">
+      <DependentUpon>UserFilterSerieRomance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieRomance.aspx.designer.cs">
+      <DependentUpon>UserFilterSerieRomance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieTerror.aspx.cs">
+      <DependentUpon>UserFilterSerieTerror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filter\UserFilterSerieTerror.aspx.designer.cs">
+      <DependentUpon>UserFilterSerieTerror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="newpassword\DefaultNewPassword.Master.cs">
+      <DependentUpon>DefaultNewPassword.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="newpassword\DefaultNewPassword.Master.designer.cs">
+      <DependentUpon>DefaultNewPassword.Master</DependentUpon>
+    </Compile>
+    <Compile Include="newpassword\NewPassword.aspx.cs">
+      <DependentUpon>NewPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="newpassword\NewPassword.aspx.designer.cs">
+      <DependentUpon>NewPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="newuser\DefaultNewUser.Master.cs">
+      <DependentUpon>DefaultNewUser.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="newuser\DefaultNewUser.Master.designer.cs">
+      <DependentUpon>DefaultNewUser.Master</DependentUpon>
+    </Compile>
+    <Compile Include="newuser\NewUser.aspx.cs">
+      <DependentUpon>NewUser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="newuser\NewUser.aspx.designer.cs">
+      <DependentUpon>NewUser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="user\DefaultUser.Master.cs">
+      <DependentUpon>DefaultUser.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="user\DefaultUser.Master.designer.cs">
+      <DependentUpon>DefaultUser.Master</DependentUpon>
+    </Compile>
+    <Compile Include="user\ProfileUser.aspx.cs">
+      <DependentUpon>ProfileUser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="user\ProfileUser.aspx.designer.cs">
+      <DependentUpon>ProfileUser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="user\UserFavorite.aspx.cs">
+      <DependentUpon>UserFavorite.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="user\UserFavorite.aspx.designer.cs">
+      <DependentUpon>UserFavorite.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="utilities\Clear.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="adm\DefaultAdm.Master" />
+    <Content Include="newuser\DefaultNewUser.Master" />
+    <Content Include="newpassword\DefaultNewPassword.Master" />
+    <Content Include="filter\AdmFilterSerie.Master" />
+    <Content Include="filter\UserFilterFilme.Master" />
+    <Content Include="filter\UserFilterSerie.Master" />
+    <Content Include="filter\AdmFilterFilme.Master" />
+    <None Include="packages.config" />
+    <Content Include="user\DefaultUser.Master" />
+    <Content Include="resource\js\lottieflow-arrow-05-1-000000-easey.json" />
+    <Content Include="resource\js\lottieflow-arrow-08-2-000000-easey.json" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EnxamePhobos.BLL\EnxamePhobos.BLL.csproj">
+      <Project>{da439e66-4c2a-4b12-a4f2-9b5500098c98}</Project>
+      <Name>EnxamePhobos.BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EnxamePhobos.DTO\EnxamePhobos.DTO.csproj">
+      <Project>{73340cb4-07e3-427d-90c6-95ec684243fa}</Project>
+      <Name>EnxamePhobos.DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>60309</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:60309/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este projeto faz referência a pacotes do NuGet que não estão presentes neste computador. Use a Restauração de Pacotes do NuGet para baixá-los.  Para obter mais informações, consulte http://go.microsoft.com/fwlink/?LinkID=322105. O arquivo ausente é {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,919 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Lato';
+}
+
+body {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #141414), linear-gradient(to top, rgba(0, 0, 0, 0), #141414), url(/resource/img/fundo.png);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e21515;
+    border-radius: 20px;
+    transition: all .3s;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: #a11313;
+        transition: all .3s;
+    }
+
+::placeholder {
+    color: #999999;
+    font-weight: bold;
+}
+
+input[type="submit"]:focus {
+    outline: none;
+}
+
+input[type="file"] {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu {
+    width: 250px;
+    background-color: #1A1A1A;
+    position: fixed;
+    top: 50%;
+    left: 0;
+    height: 100%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    border-right: 3px solid #333333;
+}
+
+
+.card {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #141414), linear-gradient(to top, rgba(0, 0, 0, 0), #141414), url(../img/fundo.png);
+    padding: 70px;
+    margin-left: 249px;
+    width: 87%;
+    overflow: auto;
+}
+
+    .card .menuinfo li {
+        transform: translateX(575px);
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        border: 3px solid #333333;
+        background-color: #1A1A1A;
+        padding: 12px;
+        width: 380px;
+        border-radius: 12px;
+        margin-bottom: 44px;
+        margin-top: -20px;
+        transition: all .3s;
+    }
+
+        .card .menuinfo li:hover {
+            background: #444444;
+            transition: all .3s;
+        }
+
+    .card #ContentPlaceHolder1_btnRecord, .card #ContentPlaceHolder1_btnClear {
+        margin-right: 18px;
+    }
+
+    .card #ContentPlaceHolder1_btnSair {
+        transform: translateY(110px);
+    }
+
+    .card #ContentPlaceHolder1_lblMessage, .card #ContentPlaceHolder1_lblFilter, .cardUser #ContentPlaceHolder1_lblNome, .cardUser #ContentPlaceHolder1_lblEmail, .cardUser #ContentPlaceHolder1_lblCelular, .cardUser #ContentPlaceHolder1_lblSenha, .cardUser #ContentPlaceHolder1_lblResult, .cardUser #ContentPlaceHolder1_lblDataNascimento, .cardInfo #ContentPlaceHolder1_lblMessage, .cardInfo #ContentPlaceHolder1_lblSearch, .cardPassword #ContentPlaceHolder1_lblMessage {
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    .card span {
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .card .file-upload-btn {
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e21515;
+        color: white;
+        padding: 15px;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        transition: all .3s;
+        margin-bottom: 35px;
+        gap: 7px;
+    }
+
+        .card .file-upload-btn i {
+            font-size: 25px;
+        }
+
+
+        .card .file-upload-btn:hover {
+            transition: all .3s;
+            background-color: #a11313;
+        }
+
+    .card li {
+        margin-bottom: 10px;
+    }
+
+    .card h4 {
+        transform: translateY(-10px);
+        color: #ffffff;
+        font-size: 18px;
+        margin-bottom: 50px;
+        position: relative;
+        padding-bottom: 5px;
+        transition: all .3s;
+    }
+
+        .card h4::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: #e21515;
+            border-radius: 5px;
+            transform: scaleX(0);
+            transition: all 0.6s ease;
+        }
+
+        .card h4::before {
+            bottom: 0;
+            left: 0;
+        }
+
+        .card h4:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card h4:hover {
+            transition: all .3s;
+            color: #e21515;
+        }
+
+    .card h2 {
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        margin-left: 5px;
+    }
+
+    .card input[type="text"], .cardInfo input[type="text"], .cardInfo input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        padding-left: 40px;
+        border: 3px solid #333333;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #ffffff;
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: bold;
+        transition: all .3s;
+    }
+
+        .card input[type="text"]:hover {
+            background: #444444;
+            transition: all .3s;
+        }
+
+        .card input[type="text"]:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+    .card select {
+        padding: 8px;
+        padding-left: 40px;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #999999;
+        font-size: 16px;
+        font-weight: bold;
+        border: 3px solid #333333;
+        transition: all .3s;
+        margin-bottom: 15px;
+    }
+
+        .card select:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+    .card .search {
+        display: flex;
+        gap: 22px;
+        margin-bottom: 25px;
+        transform: translateY(18px);
+    }
+
+        .card .search input[type="text"] {
+            width: 1262px;
+        }
+
+    .card textarea {
+        width: 100%;
+        padding: 12px;
+        padding-left: 40px;
+        border: 3px solid #333333;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #ffffff;
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: bold;
+        transition: all .3s;
+        resize: none;
+    }
+
+        .card textarea:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+        .card textarea:hover {
+            background: #444444;
+            transition: all .3s;
+        }
+
+    .card select:hover {
+        background: #444444;
+        transition: all .3s;
+    }
+
+    .card input[type="submit"] {
+        background-color: #e21515;
+        color: #ffffff;
+        font-weight: bold;
+        border-radius: 12px;
+        padding: 12px;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all .3s;
+        margin-bottom: 15px;
+    }
+
+        .card input[type="submit"]:hover {
+            transition: all .3s;
+            background-color: #a11313;
+        }
+
+    .card table {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 20px;
+        border: 3px solid #333333;
+        color: #ffffff;
+        background-color: #1A1A1A;
+        transform: translateY(10px);
+    }
+
+        .card table th, .card table td {
+            padding: 10px;
+            text-align: center;
+            border: 3px solid #333333;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .card table tr:hover {
+            background-color: #444444;
+        }
+
+        .card table td input[type="button"] {
+            padding: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            background-color: #e21515;
+            color: #ffffff;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+            .card table td input[type="button"]:hover {
+                background-color: #a11313;
+            }
+
+.cardInfo {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #141414), linear-gradient(to top, rgba(0, 0, 0, 0), #141414), url(../img/fundo.png);
+    padding: 70px;
+    margin-left: 249px;
+    width: 87%;
+    height: 100%;
+    overflow: auto;
+}
+
+    .cardInfo .menuinfo li {
+        transform: translateX(696px);
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        border: 3px solid #333333;
+        background-color: #1A1A1A;
+        padding: 12px;
+        width: 140px;
+        border-radius: 12px;
+        margin-bottom: 100px;
+        margin-top: -20px;
+        transition: all .3s;
+    }
+
+        .cardInfo .menuinfo li:hover {
+            background: #444444;
+            transition: all .3s;
+        }
+
+    .cardInfo #ContentPlaceHolder1_btnVoltar {
+        margin-top: 10px;
+        margin-right: 18px;
+    }
+
+    .cardInfo #ContentPlaceHolder1_lblMessage {
+        display: flex;
+        transform: translateX(152px)
+    }
+
+    .cardInfo #ContentPlaceHolder1_btnSair {
+        transform: translateY(190px);
+    }
+
+    .cardInfo #ContentPlaceHolder1_btnExcluirConta {
+        width: 120px;
+    }
+
+    .cardInfo li {
+        margin-bottom: 10px;
+    }
+
+    .cardInfo .infoAll {
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+    }
+
+    .cardInfo .imageButton {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .cardInfo h1 {
+        color: #ffffff;
+        font-size: 35px;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .cardInfo h4 {
+        transform: translateY(-10px);
+        color: #ffffff;
+        font-size: 18px;
+        margin-bottom: 60px;
+        padding-bottom: 5px;
+        position: relative;
+        transition: all .3s;
+    }
+
+        .cardInfo h4::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: #e21515;
+            border-radius: 5px;
+            transform: scaleX(0);
+            transition: all 0.6s ease;
+        }
+
+        .cardInfo h4::before {
+            bottom: 0;
+            left: 0;
+        }
+
+        .cardInfo h4:hover::before {
+            transform: scaleX(1);
+        }
+
+        .cardInfo h4:hover {
+            transition: all .3s;
+            color: #e21515;
+        }
+
+    .cardInfo h2 {
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        margin-left: 5px;
+        margin-bottom: 10px;
+    }
+
+    .cardInfo #ContentPlaceHolder1_txtNome, .cardInfo #ContentPlaceHolder1_txtEmail, .cardInfo #ContentPlaceHolder1_txtSenha, .cardInfo #ContentPlaceHolder1_txtNumero, .cardInfo #ContentPlaceHolder1_txtDataNascimento {
+        width: 530px;
+        padding: 12px;
+        border: 3px solid #333333;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #ffffff;
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: bold;
+        display: flex;
+        transition: all .3s;
+    }
+
+        .cardInfo #ContentPlaceHolder1_txtNome:focus, .cardInfo #ContentPlaceHolder1_txtEmail:focus, .cardInfo #ContentPlaceHolder1_txtSenha:focus, .cardInfo #ContentPlaceHolder1_txtNumero:focus, .cardInfo #ContentPlaceHolder1_txtDataNascimento:focus, .cardInfo #ContentPlaceHolder1_txtSearch:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+
+        .cardInfo #ContentPlaceHolder1_txtNome:hover, .cardInfo #ContentPlaceHolder1_txtEmail:hover, .cardInfo #ContentPlaceHolder1_txtSenha:hover, .cardInfo #ContentPlaceHolder1_txtNumero:hover, .cardInfo #ContentPlaceHolder1_txtDataNascimento:hover {
+            background: #444444;
+            transition: all .3s;
+        }
+
+    .cardInfo .buttonVoltar {
+        margin-left: 20px;
+    }
+
+    .cardInfo .search {
+        display: flex;
+        gap: 22px;
+        transform: translateX(3px);
+    }
+
+        .cardInfo .search input[type="text"] {
+            width: 1262px;
+        }
+
+    .cardInfo input[type="submit"] {
+        background-color: #e21515;
+        color: #ffffff;
+        font-weight: bold;
+        border-radius: 12px;
+        padding: 12px;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all .3s;
+        margin-bottom: 15px;
+    }
+
+    .cardInfo #ContentPlaceHolder1_btnSalvar {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    .cardInfo input[type="submit"]:hover {
+        transition: all .3s;
+        background-color: #a11313;
+    }
+
+.Login {
+    background-color: #141414;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #141414;
+    border: 3px solid #333333;
+    padding: 2em;
+    max-width: 450px;
+    text-align: center;
+}
+
+    .Login li img {
+        width: 80%;
+        height: auto;
+    }
+
+    .Login li h1 {
+        color: #ffffff;
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+
+    .Login li input[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        background-color: #e21515;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all .3s;
+        margin-top: 20px;
+    }
+
+        .Login li input[type="submit"]:hover {
+            transition: all .3s;
+            background-color: #a11313;
+        }
+
+    .Login li #btnNewPassword {
+        width: auto;
+        margin-left: auto;
+        margin-right: -10px;
+        margin-top: -30px;
+        display: block;
+        text-align: right;
+        background-color: transparent;
+        color: #e21515;
+        border: none;
+        font-size: 16px;
+        transition: all .3s;
+    }
+
+        .Login li #btnNewPassword:hover {
+            transition: all .3s;
+            color: #a11313;
+        }
+
+        .Login li #btnCadastrar {
+            width: auto;
+            background-color: transparent;
+            color: #e21515;
+            border: none;
+            font-size: 16px;
+            display: inline-block;
+            margin-left: -8px;
+            margin-bottom: 20px;
+        }
+
+            .Login li #btnCadastrar:hover {
+                transition: all .3s;
+                color: #a11313;
+            }
+
+    .Login li #lblResult {
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 16px;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    .Login .input-container {
+        position: relative;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+        .Login .input-container input {
+            width: 100%;
+            padding: 12px;
+            border: 3px solid #333333;
+            border-radius: 12px;
+            background-color: transparent;
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+            .Login .input-container input:focus {
+                border: 3px solid #999999;
+                outline: none;
+            }
+
+                .Login .input-container input:focus + label,
+                .Login .input-container input:not(:placeholder-shown) + label {
+                    top: 1px;
+                    left: 12px;
+                    font-size: 12px;
+                    background: #141414;
+                    padding: 5px;
+                    transition: all 0.3s ease-in-out;
+                }
+
+                    .Login .input-container input:focus + label i,
+                    .Login .input-container input:not(:placeholder-shown) + label i {
+                        display: none;
+                    }
+
+        .Login .input-container label {
+            position: absolute;
+            left: 12px;
+            top: 37%;
+            transform: translateY(-50%);
+            font-size: 16px;
+            color: #999999;
+            font-weight: bold;
+            transition: all 0.3s ease-in-out;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+            .Login .input-container label i {
+                font-size: 20px;
+                color: #999999;
+                transition: all 0.3s ease-in-out;
+            }
+
+.create-account-text {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 9px;
+}
+
+.cardUser {
+    background-color: #141414;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #141414;
+    border: 3px solid #333333;
+    padding: 2em;
+    max-width: 450px;
+}
+
+    .cardUser input::placeholder {
+        color: #999999;
+        font-weight: bold;
+    }
+
+    .cardUser #ContentPlaceHolder1_btnRecord, .cardPassword #ContentPlaceHolder1_btnAtualizar {
+        margin-bottom: 10px;
+    }
+
+    .cardUser #ContentPlaceHolder1_chkAceiteTermos {
+        margin-left: -63px;
+    }
+
+    .cardUser h1 {
+        color: #ffffff;
+        font-size: 35px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .cardUser li {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+        .cardUser li img {
+            width: 80%;
+            height: auto;
+        }
+
+    .cardUser input {
+        width: 100%;
+        padding: 12px;
+        padding-left: 40px;
+        border: 3px solid #333333;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+        .cardUser input:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+    .cardUser #ContentPlaceHolder1_btnVoltarNome, .cardUser #ContentPlaceHolder1_btnVoltarEmail, .cardUser #ContentPlaceHolder1_btnVoltarCelular, .cardUser #ContentPlaceHolder1_btnVoltarDataNascimento, .cardUser #ContentPlaceHolder1_btnVoltarCadastro {
+        transform: translateY(-10px);
+        background-color: transparent;
+        transition: all .3s;
+        border: 3px solid #e21515;
+    }
+
+        .cardUser #ContentPlaceHolder1_btnVoltarNome:hover, .cardUser #ContentPlaceHolder1_btnVoltarEmail:hover, .cardUser #ContentPlaceHolder1_btnVoltarCelular:hover, .cardUser #ContentPlaceHolder1_btnVoltarDataNascimento:hover, .cardUser #ContentPlaceHolder1_btnVoltarCadastro:hover {
+            background-color: #e21515;
+            transition: all .3s;
+            border: 3px solid #e21515;
+        }
+
+    .cardUser #ContentPlaceHolder1_btnProximaNome, .cardUser #ContentPlaceHolder1_btnProximaEmail, .cardUser #ContentPlaceHolder1_btnProximaCelular, .cardUser #ContentPlaceHolder1_btnProximaDataNascimento, .cardUser #ContentPlaceHolder1_btnProximaCadastro {
+        margin-top: 10px;
+    }
+
+    .cardUser input[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        background-color: #e21515;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all .3s;
+    }
+
+        .cardUser input[type="submit"]:hover {
+            transition: all .3s;
+            background-color: #a11313;
+        }
+
+    .cardUser li input[type="checkbox"] {
+        transform: translateY(1px);
+        margin-left: -50px;
+    }
+
+    .cardUser a {
+        color: #e21515;
+        margin-left: 3px;
+    }
+
+.cardPassword {
+    background-color: #141414;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #141414;
+    border: 3px solid #333333;
+    padding: 2em;
+    max-width: 450px;
+}
+
+    .cardPassword input::placeholder {
+        color: #999999;
+        font-weight: bold;
+    }
+
+    .cardPassword h1 {
+        color: #ffffff;
+        font-size: 35px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .cardPassword li {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+        .cardPassword li img {
+            width: 80%;
+            height: auto;
+        }
+
+    .cardPassword input {
+        width: 100%;
+        padding: 12px;
+        padding-left: 40px;
+        border: 3px solid #333333;
+        border-radius: 12px;
+        background-color: #1A1A1A;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+        .cardPassword input:focus {
+            border: 3px solid #999999;
+            outline: none;
+        }
+
+    .cardPassword #ContentPlaceHolder1_btnVoltar {
+        background-color: transparent;
+        transition: all .3s;
+        border: 3px solid #e21515;
+    }
+
+        .cardPassword #ContentPlaceHolder1_btnVoltar:hover {
+            background-color: #e21515;
+            transition: all .3s;
+            border: 3px solid #e21515;
+        }
+
+    .cardPassword input[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        background-color: #e21515;
+        color: #ffffff;
+        border: none;
+        border-radius: 12px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all .3s;
+    }
+
+        .cardPassword input[type="submit"]:hover {
+            background-color: #a11313;
+            transition: all .3s;
+        }
+
+    .cardPassword li input[type="checkbox"] {
+        margin-left: -152px;
+    }
+
+.container-favorite {
+    display: flex;
+    gap: 22px;
+    transform: translateX(5px);
+    margin-top: 40px;
+}
+
+.card-favorite {
+    display: flex;
+    border-right: 3px solid #333333;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 768px;
+}
+
+.cards-favorite {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 750px;
+    transform: translateX(9px);
+}
+
+.card-favorite h2 {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(60%);
+    font-size: 18px;
+}
+
+.cards-favorite h2 {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(70%);
+    font-size: 18px;
+}
+
+.favorito-card {
+    width: 350px;
+    align-items: center;
+}
+
+    .favorito-card img {
+        width: 350px;
+        margin-bottom: 10px;
+        border-radius: 12px;
+    }
+
+    .favorito-card h3 {
+        font-size: 22px;
+        color: #ffffff;
+    }
+
+    .favorito-card .buttons {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+        .favorito-card .buttons a {
+            transform: translateY(-2px);
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: gold;
+            font-size: 30px;
+        }

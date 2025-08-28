@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EA49D711-A0F4-4CFC-B9EA-5F7C38E9C319}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EnxamePhobos.Desktop</RootNamespace>
+    <AssemblyName>EnxamePhobos.Desktop</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmFavoritos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFavoritos.Designer.cs">
+      <DependentUpon>frmFavoritos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFilmes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFilmes.Designer.cs">
+      <DependentUpon>frmFilmes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCadastrarFilme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCadastrarFilme.Designer.cs">
+      <DependentUpon>frmCadastrarFilme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCadastrarSerie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCadastrarSerie.Designer.cs">
+      <DependentUpon>frmCadastrarSerie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCadastrarUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCadastrarUser.Designer.cs">
+      <DependentUpon>frmCadastrarUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCriar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCriar.Designer.cs">
+      <DependentUpon>frmCriar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditarFilme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditarFilme.Designer.cs">
+      <DependentUpon>frmEditarFilme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditarSerie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditarSerie.Designer.cs">
+      <DependentUpon>frmEditarSerie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditarUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditarUser.Designer.cs">
+      <DependentUpon>frmEditarUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExcluirFilme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExcluirFilme.Designer.cs">
+      <DependentUpon>frmExcluirFilme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExcluirSerie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExcluirSerie.Designer.cs">
+      <DependentUpon>frmExcluirSerie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExcluirUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExcluirUser.Designer.cs">
+      <DependentUpon>frmExcluirUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGerenciarFilme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGerenciarFilme.Designer.cs">
+      <DependentUpon>frmGerenciarFilme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGerenciarSerie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGerenciarSerie.Designer.cs">
+      <DependentUpon>frmGerenciarSerie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGerenciarUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGerenciarUser.Designer.cs">
+      <DependentUpon>frmGerenciarUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSeries.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSeries.Designer.cs">
+      <DependentUpon>frmSeries.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdiAdm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mdiAdm.Designer.cs">
+      <DependentUpon>mdiAdm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdiUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mdiUser.Designer.cs">
+      <DependentUpon>mdiUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRecuperar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRecuperar.Designer.cs">
+      <DependentUpon>frmRecuperar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmFavoritos.resx">
+      <DependentUpon>frmFavoritos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFilmes.resx">
+      <DependentUpon>frmFilmes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCadastrarFilme.resx">
+      <DependentUpon>frmCadastrarFilme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCadastrarSerie.resx">
+      <DependentUpon>frmCadastrarSerie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCadastrarUser.resx">
+      <DependentUpon>frmCadastrarUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCriar.resx">
+      <DependentUpon>frmCriar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditarFilme.resx">
+      <DependentUpon>frmEditarFilme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditarSerie.resx">
+      <DependentUpon>frmEditarSerie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditarUser.resx">
+      <DependentUpon>frmEditarUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExcluirFilme.resx">
+      <DependentUpon>frmExcluirFilme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExcluirSerie.resx">
+      <DependentUpon>frmExcluirSerie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExcluirUser.resx">
+      <DependentUpon>frmExcluirUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGerenciarFilme.resx">
+      <DependentUpon>frmGerenciarFilme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGerenciarSerie.resx">
+      <DependentUpon>frmGerenciarSerie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGerenciarUser.resx">
+      <DependentUpon>frmGerenciarUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSeries.resx">
+      <DependentUpon>frmSeries.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdiAdm.resx">
+      <DependentUpon>mdiAdm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdiUser.resx">
+      <DependentUpon>mdiUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRecuperar.resx">
+      <DependentUpon>frmRecuperar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EnxamePhobos.BLL\EnxamePhobos.BLL.csproj">
+      <Project>{DA439E66-4C2A-4B12-A4F2-9B5500098C98}</Project>
+      <Name>EnxamePhobos.BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EnxamePhobos.DTO\EnxamePhobos.DTO.csproj">
+      <Project>{73340CB4-07E3-427D-90C6-95EC684243FA}</Project>
+      <Name>EnxamePhobos.DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
